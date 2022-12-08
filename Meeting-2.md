@@ -1,0 +1,1 @@
+Discussed next parts needed for the project such as database implementation and php api development. We decided that Ethan will work on the php api backend pages while Nate will work with the javascript to implement the apis to display the information on the webpage.
